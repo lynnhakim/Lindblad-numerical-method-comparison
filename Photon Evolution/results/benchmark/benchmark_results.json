@@ -1,0 +1,112 @@
+{
+  "config": {
+    "system_sizes": [
+      10,
+      15,
+      20
+    ],
+    "omega_c": 0.9,
+    "gamma": 0.3,
+    "alpha": 3.0,
+    "t_f": 20.0,
+    "dt": 0.01,
+    "cnn_iterations": 300,
+    "cnn_learning_rate": 0.001
+  },
+  "results": {
+    "rk4": [
+      {
+        "method_name": "RK4",
+        "system_size": 10,
+        "computation_time": 0.6452181339263916,
+        "memory_usage_mb": 0.09975242614746094,
+        "final_n_expect": 0.010195589898338492,
+        "error_vs_exact": 0.0101955898983508,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.5773234126394085,
+          "n_exact": -1.2307748943845408e-14,
+          "std_last_100": 0.0010273437026446263,
+          "n_steps": 2000
+        }
+      },
+      {
+        "method_name": "RK4",
+        "system_size": 15,
+        "computation_time": 0.7620649337768555,
+        "memory_usage_mb": 0.12336158752441406,
+        "final_n_expect": 0.02072332661159694,
+        "error_vs_exact": 0.02072332661138484,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.938088874297287,
+          "n_exact": 2.121018180855799e-13,
+          "std_last_100": 0.0020881556932513933,
+          "n_steps": 2000
+        }
+      },
+      {
+        "method_name": "RK4",
+        "system_size": 20,
+        "computation_time": 0.7868990898132324,
+        "memory_usage_mb": 0.15802288055419922,
+        "final_n_expect": 0.02232150370747046,
+        "error_vs_exact": 0.02232150370752531,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.9769351038051383,
+          "n_exact": -5.484811187819903e-14,
+          "std_last_100": 0.002249193670605126,
+          "n_steps": 2000
+        }
+      }
+    ],
+    "cnn": [
+      {
+        "method_name": "CNN",
+        "system_size": 10,
+        "computation_time": 1.2672719955444336,
+        "memory_usage_mb": 0.049793243408203125,
+        "final_n_expect": 4.137625374299204,
+        "error_vs_exact": 4.137625374299216,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.07558227977094872,
+          "n_exact": -1.2307748943845408e-14,
+          "final_loss": 0.6288333209859631,
+          "n_iterations": 300
+        }
+      },
+      {
+        "method_name": "CNN",
+        "system_size": 15,
+        "computation_time": 1.3924219608306885,
+        "memory_usage_mb": 0.06702518463134766,
+        "final_n_expect": 7.329195006597544,
+        "error_vs_exact": 7.329195006597332,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.06826637431029976,
+          "n_exact": 2.121018180855799e-13,
+          "final_loss": 3.777862788608858,
+          "n_iterations": 300
+        }
+      },
+      {
+        "method_name": "CNN",
+        "system_size": 20,
+        "computation_time": 1.4244379997253418,
+        "memory_usage_mb": 0.1017313003540039,
+        "final_n_expect": 10.177951196103628,
+        "error_vs_exact": 10.177951196103683,
+        "converged": false,
+        "additional_metrics": {
+          "fidelity": 0.051565277101232494,
+          "n_exact": -5.484811187819903e-14,
+          "final_loss": 5.31498016562358,
+          "n_iterations": 300
+        }
+      }
+    ]
+  }
+}
