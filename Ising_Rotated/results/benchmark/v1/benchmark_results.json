@@ -1,0 +1,142 @@
+{
+  "config": {
+    "system_sizes": [
+      4,
+      6,
+      8
+    ],
+    "h": -0.125,
+    "J": -0.5,
+    "gamma": 1.0,
+    "rk4_dt": 0.05,
+    "rk4_t_max": 150.0,
+    "rk4_tol": 1e-08
+  },
+  "results": {
+    "ed": [
+      {
+        "method_name": "ED",
+        "system_size": 4,
+        "computation_time": 0.11509441601810977,
+        "memory_usage_mb": 0.8018665313720703,
+        "residual": 2.0769222084579397e-15,
+        "fidelity_vs_ed": null,
+        "trace_dist_vs_ed": null,
+        "converged": true,
+        "obs_sx": 0.3158253812928733,
+        "obs_sz": -2.787700625894729e-15,
+        "additional_metrics": {
+          "smallest_eigenvalue": -1.8206243011677587e-15,
+          "dim": 16,
+          "liouv_dim": 256
+        }
+      },
+      {
+        "method_name": "ED",
+        "system_size": 6,
+        "computation_time": 1.648227209050674,
+        "memory_usage_mb": 26.246461868286133,
+        "residual": 1.2264573785220351e-14,
+        "fidelity_vs_ed": null,
+        "trace_dist_vs_ed": null,
+        "converged": true,
+        "obs_sx": 0.3450734904462533,
+        "obs_sz": -7.943877037656458e-15,
+        "additional_metrics": {
+          "smallest_eigenvalue": 6.681882259733691e-15,
+          "dim": 64,
+          "liouv_dim": 4096
+        }
+      },
+      {
+        "method_name": "ED",
+        "system_size": 8,
+        "computation_time": 161.35893879202195,
+        "memory_usage_mb": 736.1287755966187,
+        "residual": 7.790486742980593e-15,
+        "fidelity_vs_ed": null,
+        "trace_dist_vs_ed": null,
+        "converged": true,
+        "obs_sx": 0.35875371469187395,
+        "obs_sz": 1.1430743504514673e-15,
+        "additional_metrics": {
+          "smallest_eigenvalue": 9.222504117216731e-15,
+          "dim": 256,
+          "liouv_dim": 65536
+        }
+      }
+    ],
+    "rk4": [
+      {
+        "method_name": "RK4",
+        "system_size": 4,
+        "computation_time": 0.24454112496459857,
+        "memory_usage_mb": 0.05279827117919922,
+        "residual": 9.719101162076105e-09,
+        "fidelity_vs_ed": 0.9382300721912904,
+        "trace_dist_vs_ed": 0.24639918584922976,
+        "converged": true,
+        "obs_sx": 0.31582538558797185,
+        "obs_sz": -4.683753385137379e-16,
+        "additional_metrics": {
+          "final_t": 20.05000000000015,
+          "n_steps": 401,
+          "infidelity": 0.0617699278087096
+        }
+      },
+      {
+        "method_name": "RK4",
+        "system_size": 6,
+        "computation_time": 1.2717500000144355,
+        "memory_usage_mb": 0.8178558349609375,
+        "residual": 9.917407944798601e-09,
+        "fidelity_vs_ed": 0.940642608587026,
+        "trace_dist_vs_ed": 0.32666888588362364,
+        "converged": true,
+        "obs_sx": 0.34507349603957516,
+        "obs_sz": -4.3599383362883753e-16,
+        "additional_metrics": {
+          "final_t": 19.100000000000136,
+          "n_steps": 382,
+          "infidelity": 0.059357391412974025
+        }
+      },
+      {
+        "method_name": "RK4",
+        "system_size": 8,
+        "computation_time": 41.011861000035424,
+        "memory_usage_mb": 12.00228500366211,
+        "residual": 9.663428643849578e-09,
+        "fidelity_vs_ed": 0.9884742167151668,
+        "trace_dist_vs_ed": 0.07160906504381682,
+        "converged": true,
+        "obs_sx": 0.3587537219480811,
+        "obs_sz": -4.474502365847677e-16,
+        "additional_metrics": {
+          "final_t": 18.400000000000126,
+          "n_steps": 368,
+          "infidelity": 0.011525783284833224
+        }
+      }
+    ],
+    "cnn": [
+      {
+        "method_name": "CNN",
+        "system_size": 8,
+        "computation_time": 0.002404458005912602,
+        "memory_usage_mb": 0.0,
+        "residual": 0.4795574045658312,
+        "fidelity_vs_ed": 0.8081256492251345,
+        "trace_dist_vs_ed": 0.3875877491376497,
+        "converged": false,
+        "obs_sx": 0.5060658554345687,
+        "obs_sz": -0.0036442402575658627,
+        "additional_metrics": {
+          "infidelity": 0.19187435077486548,
+          "trained_offline": true,
+          "n_train_iters": 5000
+        }
+      }
+    ]
+  }
+}
